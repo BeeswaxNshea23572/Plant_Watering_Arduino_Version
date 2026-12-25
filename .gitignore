@@ -1,0 +1,7 @@
+# Wi-Fi password and key: never commit
+sketches/plant_watering_wifi/arduino_secrets.h
+__pycache__/
+*.pyc
+
+# arduino-cli build output
+sketches/*/build/
